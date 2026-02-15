@@ -16,7 +16,7 @@ function displaySongs(songList) {
 }
 function filterSongs(genre) {
   if (genre === "All") {
-    displaySongs(song);
+    displaySongs(songs);
   } else {
     const filteredSongs = songs.filter((song) => song.genre === genre);
     displaySongs(filteredSongs);
